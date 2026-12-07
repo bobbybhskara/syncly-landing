@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-label="Syncly capsule mark">
+<title>Syncly capsule mark</title>
+<defs><clipPath id="left-mark-c" clipPathUnits="userSpaceOnUse"><rect x="29" y="56" width="124" height="66" rx="33" transform="rotate(-42 91 89)"/></clipPath></defs><g transform="translate(6,43) scale(0.94)"><g fill="#687BF7"><rect x="29" y="56" width="124" height="66" rx="33" transform="rotate(-42 91 89)"/></g>
+<g fill="#2B61B2"><rect x="100" y="56" width="124" height="66" rx="33" transform="rotate(-42 162 89)"/></g>
+<g clip-path="url(#left-mark-c)" fill="#0B2470"><rect x="100" y="56" width="124" height="66" rx="33" transform="rotate(-42 162 89)"/></g></g>
+</svg>
