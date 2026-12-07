@@ -1,5 +1,7 @@
 # Syncly · Landing page
 
+Live: https://syncly-landing.vercel.app · Waitlist sheet: "Syncly Waitlist" in Google Drive
+
 Static landing page for **Syncly**: plain HTML + CSS + vanilla JS, no framework, no build step.
 Design source: Figma file `sV2Jm2nDC1ioTaYGhYzHKh`, page "Landing Page" (desktop `147:3`, mobile `156:534`, Mist tokens).
 
