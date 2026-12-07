@@ -28,7 +28,8 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" />
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" media="print" onload="this.media='all'" />
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" /></noscript>
   <link rel="preload" as="image" type="image/webp" href="/assets/screens/tasks.webp" fetchpriority="high" />
 
   <link rel="stylesheet" href="/style.css" />
@@ -133,20 +134,20 @@
       <section class="hero" aria-labelledby="hero-title">
         <div class="container hero__grid">
           <div class="hero__copy">
-            <p class="eyebrow" data-reveal>
+            <p class="eyebrow" data-reveal style="--i:1">
               <span class="eyebrow__tag" data-i18n="hero.new">New</span>
               <span class="eyebrow__text">#KerjaKelompokItuEstafet<span class="eyebrow__rest" data-i18n="hero.eyebrowRest"> - pass the baton, every time</span></span>
             </p>
-            <h1 class="hero__title" id="hero-title" data-reveal>
+            <h1 class="hero__title" id="hero-title" data-reveal style="--i:2">
               <span data-i18n="hero.title1">Work Together,</span><br />
               <span class="grad-text" data-i18n="hero.title2">Move Forward.</span>
             </h1>
-            <p class="hero__sub" data-reveal data-i18n="hero.sub">Syncly is the shared workspace for university students in Jabodetabek. Split the work, see who is waiting on whom, and track everyone’s progress, without chasing updates in the group chat.</p>
-            <div class="hero__ctas" data-reveal>
+            <p class="hero__sub" data-reveal style="--i:3" data-i18n="hero.sub">Syncly is the shared workspace for university students in Jabodetabek. Split the work, see who is waiting on whom, and track everyone’s progress, without chasing updates in the group chat.</p>
+            <div class="hero__ctas" data-reveal style="--i:4">
               <a class="btn btn--primary btn--md" href="#waitlist"><span data-i18n="hero.cta1">Join the Waitlist</span> <svg class="ic ic--18" aria-hidden="true"><use href="#i-arrow"/></svg></a>
               <a class="btn btn--glass btn--md" href="#" data-proto target="_blank" rel="noopener"><span data-i18n="hero.cta2">Try Prototype</span> <svg class="ic ic--18" aria-hidden="true"><use href="#i-external"/></svg></a>
             </div>
-            <dl class="stats" data-reveal>
+            <dl class="stats" data-reveal style="--i:5">
               <div class="stat"><dt class="stat__num">5</dt><dd><span class="lbl-long" data-i18n="stats.s1">Student interviews</span><span class="lbl-short" data-i18n="stats.s1s">Interviews</span></dd></div>
               <div class="stat"><dt class="stat__num">10</dt><dd><span class="lbl-long" data-i18n="stats.s2">Core MVP features</span><span class="lbl-short" data-i18n="stats.s2s">MVP features</span></dd></div>
               <div class="stat"><dt class="stat__num">Rp0</dt><dd><span class="lbl-long" data-i18n="stats.s3">To start, for students</span><span class="lbl-short" data-i18n="stats.s3s">To start</span></dd></div>

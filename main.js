@@ -529,11 +529,10 @@ function initMotion() {
   gsap.registerPlugin(ST);
   gsap.defaults({ ease: "power3.out" });
 
-  if (reduceMotion) { gsap.set("[data-reveal]", { opacity: 1, y: 0 }); return; }
+  if (reduceMotion) { gsap.set("[data-reveal]:not(.hero [data-reveal])", { opacity: 1, y: 0 }); return; }
 
   // Hero intro
-  const heroItems = $$(".hero [data-reveal]");
-  gsap.to(heroItems, { opacity: 1, y: 0, duration: 0.9, stagger: 0.08, delay: 0.1 });
+  // (hero copy intro is a CSS animation, see style.css)
   gsap.from(".hero__visual .px", { opacity: 0, y: 40, duration: 1.1, stagger: 0.08, delay: 0.25 });
 
   // Section reveals: fade up once on enter

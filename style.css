@@ -611,8 +611,11 @@ button { cursor: pointer; background: none; border: 0; padding: 0; }
 .footer__tag { font-size: 14px; font-weight: 500; color: var(--brand); }
 
 /* ---------- Reveal (only hidden when JS + motion are on) ---------- */
-html.motion.js [data-reveal] { opacity: 0; transform: translateY(24px); }
+html.motion.js [data-reveal]:not(.hero [data-reveal]) { opacity: 0; transform: translateY(24px); }
 html.motion.js.no-gsap [data-reveal] { opacity: 1; transform: none; }
+/* Hero intro runs in CSS so the headline paints without waiting for JS (better LCP) */
+html.motion .hero [data-reveal] { animation: fade-up .9s var(--ease) both; animation-delay: calc(var(--i, 0) * 80ms + 60ms); }
+@keyframes fade-up { from { opacity: 0; transform: translateY(24px); } }
 
 /* =========================================================
    Responsive
@@ -735,6 +738,11 @@ html.motion.js.no-gsap [data-reveal] { opacity: 1; transform: none; }
   .footer__bottom { flex-direction: column-reverse; align-items: flex-start; gap: 24px; }
 
   .blob { transform: scale(1); opacity: .9; }
+  /* Backdrop blur on many large cards is costly on phones; use a denser fill instead */
+  .card, .faq__item, .dep, .chat__bubble, .task-card, .btn--glass { -webkit-backdrop-filter: none; backdrop-filter: none; }
+  .card, .faq__item { background: rgba(255, 255, 255, .86); }
+  .plan--featured { background: linear-gradient(160deg, #0b2470 0%, #4958cc 75%, #5e70fa 100%); }
+  .task-card, .chat__bubble { background: rgba(255, 255, 255, .8); }
 }
 
 @media (prefers-reduced-motion: reduce) {
