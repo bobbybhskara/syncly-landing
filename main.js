@@ -21,7 +21,7 @@ const I18N = {
     "nav.closeMenu": "Close menu",
 
     "hero.new": "New",
-    "hero.eyebrowRest": " - pass the baton, every time",
+    "hero.eyebrowRest": " - make sure the baton gets there",
     "hero.title1": "Work Together,",
     "hero.title2": "Move Forward.",
     "hero.sub": "Syncly is the shared workspace for university students in Jabodetabek. Split the work, see who is waiting on whom, and track everyone’s progress, without chasing updates in the group chat.",
@@ -33,11 +33,11 @@ const I18N = {
     "stats.s3": "To start, for students", "stats.s3s": "To start",
 
     "float.groupProgress": "Group progress",
-    "float.tasksDone": "3 of 5 tasks done",
+    "float.tasksDone": "1 of 5 tasks done",
     "float.aiTitle": "AI drafted 5 tasks",
     "float.aiSub": "Review & edit before saving",
     "float.reviewTitle": "Andi sent work for review",
-    "float.reviewSub": "Draft Riset Pengguna · 2m ago",
+    "float.reviewSub": "Draft Riset Pengguna · 2h ago",
     "float.blockedTitle": "#4 · Define User Persona",
     "float.blockedSub": "Depends on #2 · Conduct User Research",
 
@@ -72,7 +72,7 @@ const I18N = {
     "features.f2.t": "See who is waiting on whom",
     "features.f2.d": "Link tasks that depend on each other. Syncly marks them Blocked or Ready to start automatically, so the next person knows exactly when to start.",
     "features.f3.tag": "Key differentiator",
-    "features.f3.t": "Start with an AI draft",
+    "features.f3.t": "Start from an AI draft, not from scratch",
     "features.f3.d": "Upload the assignment brief and get a suggested task plan with owners, priorities, deadlines and dependencies. Review and edit everything before you save.",
     "features.f4.t": "Team Space: Chat, Files & Links, Work Review",
     "features.f4.d": "Discuss tasks in the group chat, keep every file and link tied to its task, and send work to Work Review so the group can approve it or ask for a revision.",
@@ -109,16 +109,16 @@ const I18N = {
     "pricing.free.f2": "Progress tracking",
     "pricing.free.f3": "Priority & dependencies",
     "pricing.free.f4": "Team Space: Chat, Files & Links, Work Review",
-    "pricing.free.f5": "1 AI task plan per account",
+    "pricing.free.f5": "1 free AI Generate Tasks per account, for any workspace",
     "pricing.pass.name": "Student Pass", "pricing.pass.tag": "Best value", "pricing.pass.unit": "/ 30 generates",
     "pricing.pass.desc": "Best value for a busy semester.",
-    "pricing.pass.f1": "30 AI task plans, one-time payment",
-    "pricing.pass.f2": "Not a subscription",
+    "pricing.pass.f1": "30 uses of AI Generate Tasks, one-time payment",
+    "pricing.pass.f2": "Credits don’t reset every month",
     "pricing.pass.f3": "Use credits across workspaces",
-    "pricing.pass.f4": "Save Rp48.000 vs. pay-per-use",
+    "pricing.pass.f4": "Save 32.7% (Rp48.000) vs. pay-per-use",
     "pricing.ppu.name": "Pay-per-use", "pricing.ppu.unit": "/ generate",
     "pricing.ppu.desc": "Extra AI plans only when you need them.",
-    "pricing.ppu.f1": "Pay per AI task plan",
+    "pricing.ppu.f1": "Pay per use of AI Generate Tasks",
     "pricing.ppu.f2": "No monthly subscription",
     "pricing.ppu.f3": "Flexible for every group",
     "pricing.note": "Prices come from our launch plan and will be validated with a willingness-to-pay survey before launch.",
@@ -127,15 +127,15 @@ const I18N = {
     "faq.pill": "FAQ",
     "faq.title": "Questions, answered.",
     "faq.q1": "Is Syncly free?",
-    "faq.a1": "Yes. Workspaces, tasks, progress, dependencies and collaboration are free. Only extra AI task plans are paid, and every account gets one AI plan for free.",
+    "faq.a1": "Yes. Workspaces, tasks, progress, dependencies and collaboration are free. Only extra AI Generate Tasks uses are paid, and every account gets one free use.",
     "faq.q2": "Who is Syncly for?",
-    "faq.a2": "University students working on group assignments, usually in teams of 3 to 6, plus campus communities and organizations. We’re starting with S1 students in Jabodetabek.",
+    "faq.a2": "University students working on group assignments, usually in teams of 3 to 6, plus campus communities and organizations. We’re starting with S1 students in Jabodetabek, with a pilot at UI Depok.",
     "faq.q3": "Do we have to stop using WhatsApp or Google Docs?",
     "faq.a3": "No. Keep creating your work in the tools you already use. Syncly keeps the coordination (tasks, progress, Files & Links and Work Review) in one place.",
     "faq.q4": "How does AI Generate Tasks work?",
     "faq.a4": "Upload your assignment brief. Syncly drafts tasks with suggested owners, priorities, deadlines and dependencies. Nothing is saved until your group reviews, edits and confirms it.",
     "faq.q5": "When can my group start using Syncly?",
-    "faq.a5": "We’re validating the MVP with students from November 2026 to January 2027. Join the waitlist and your group gets early access first.",
+    "faq.a5": "We tested the prototype with 12 students in two rounds this December. Public launch is planned for January 2027, at the start of the even semester. Join the waitlist and your group gets early access first.",
 
     "waitlist.pill": "Early access",
     "waitlist.title": "Be the first group to pass the baton with Syncly.",
@@ -174,7 +174,7 @@ const I18N = {
     "nav.closeMenu": "Tutup menu",
 
     "hero.new": "Baru",
-    "hero.eyebrowRest": " - oper tongkatnya, tiap kali",
+    "hero.eyebrowRest": " - pastiin tongkatnya sampai",
     "hero.title1": "Kerja Bareng,",
     "hero.title2": "Maju Bareng.",
     "hero.sub": "Syncly adalah workspace bareng buat mahasiswa di Jabodetabek. Bagi tugas, lihat siapa nunggu siapa, dan pantau progres semua anggota, tanpa harus nagih update di grup chat.",
@@ -186,11 +186,11 @@ const I18N = {
     "stats.s3": "Buat mulai, khusus mahasiswa", "stats.s3s": "Buat mulai",
 
     "float.groupProgress": "Progres kelompok",
-    "float.tasksDone": "3 dari 5 tugas beres",
+    "float.tasksDone": "1 dari 5 tugas beres",
     "float.aiTitle": "AI bikin 5 draf tugas",
     "float.aiSub": "Cek & edit dulu sebelum disimpan",
     "float.reviewTitle": "Andi kirim kerjaan buat direview",
-    "float.reviewSub": "Draft Riset Pengguna · 2 mnt lalu",
+    "float.reviewSub": "Draft Riset Pengguna · 2 jam lalu",
     "float.blockedTitle": "#4 · Define User Persona",
     "float.blockedSub": "Bergantung pada #2 · Conduct User Research",
 
@@ -225,7 +225,7 @@ const I18N = {
     "features.f2.t": "Lihat siapa nunggu siapa",
     "features.f2.d": "Hubungkan tugas yang saling bergantung. Syncly otomatis nandain Terblokir atau Siap dimulai, jadi orang berikutnya tahu persis kapan bisa mulai.",
     "features.f3.tag": "Pembeda utama",
-    "features.f3.t": "Mulai dari draf AI",
+    "features.f3.t": "Mulai dari draf AI, bukan dari nol",
     "features.f3.d": "Upload brief tugasnya, terus dapat saran rencana kerja lengkap dengan penanggung jawab, prioritas, deadline, dan dependensi. Semuanya bisa kamu cek dan edit sebelum disimpan.",
     "features.f4.t": "Team Space: Chat, Files & Links, Work Review",
     "features.f4.d": "Diskusi tugas di grup chat, simpan tiap file dan link nempel ke tugasnya, dan kirim kerjaan ke Work Review biar kelompok bisa approve atau minta revisi.",
@@ -262,16 +262,16 @@ const I18N = {
     "pricing.free.f2": "Pantau progres",
     "pricing.free.f3": "Prioritas & dependensi",
     "pricing.free.f4": "Team Space: Chat, Files & Links, Work Review",
-    "pricing.free.f5": "1 rencana tugas AI per akun",
+    "pricing.free.f5": "1x AI Generate Tasks gratis per akun, di workspace mana pun",
     "pricing.pass.name": "Student Pass", "pricing.pass.tag": "Paling hemat", "pricing.pass.unit": "/ 30 generate",
     "pricing.pass.desc": "Paling hemat buat semester yang padat.",
-    "pricing.pass.f1": "30 rencana tugas AI, sekali bayar",
-    "pricing.pass.f2": "Bukan langganan",
+    "pricing.pass.f1": "30x AI Generate Tasks, sekali bayar",
+    "pricing.pass.f2": "Kredit nggak reset tiap bulan",
     "pricing.pass.f3": "Kredit bisa dipakai di semua workspace",
-    "pricing.pass.f4": "Hemat Rp48.000 dibanding pay-per-use",
+    "pricing.pass.f4": "Hemat 32,7% (Rp48.000) dibanding pay-per-use",
     "pricing.ppu.name": "Pay-per-use", "pricing.ppu.unit": "/ generate",
     "pricing.ppu.desc": "Tambah rencana AI cuma pas butuh.",
-    "pricing.ppu.f1": "Bayar per rencana tugas AI",
+    "pricing.ppu.f1": "Bayar per penggunaan AI Generate Tasks",
     "pricing.ppu.f2": "Tanpa langganan bulanan",
     "pricing.ppu.f3": "Fleksibel buat kelompok mana pun",
     "pricing.note": "Harga diambil dari rencana peluncuran kami dan bakal divalidasi lewat survei willingness-to-pay sebelum launch.",
@@ -280,15 +280,15 @@ const I18N = {
     "faq.pill": "FAQ",
     "faq.title": "Pertanyaan, terjawab.",
     "faq.q1": "Syncly gratis nggak?",
-    "faq.a1": "Gratis. Workspace, tugas, progres, dependensi, dan kolaborasi semuanya gratis. Yang berbayar cuma rencana tugas AI tambahan, dan tiap akun dapat satu rencana AI gratis.",
+    "faq.a1": "Gratis. Workspace, tugas, progres, dependensi, dan kolaborasi semuanya gratis. Yang berbayar cuma penggunaan AI Generate Tasks tambahan, dan tiap akun dapat 1x gratis.",
     "faq.q2": "Syncly buat siapa?",
-    "faq.a2": "Buat mahasiswa yang lagi ngerjain tugas kelompok, biasanya 3 sampai 6 orang, juga komunitas dan organisasi kampus. Kami mulai dari mahasiswa S1 di Jabodetabek.",
+    "faq.a2": "Buat mahasiswa yang lagi ngerjain tugas kelompok, biasanya 3 sampai 6 orang, juga komunitas dan organisasi kampus. Kami mulai dari mahasiswa S1 di Jabodetabek, dengan pilot di UI Depok.",
     "faq.q3": "Harus berhenti pakai WhatsApp atau Google Docs?",
     "faq.a3": "Nggak. Tetap kerjain tugasnya di tools yang biasa kamu pakai. Syncly ngumpulin koordinasinya (tugas, progres, Files & Links, dan Work Review) di satu tempat.",
     "faq.q4": "AI Generate Tasks itu kerjanya gimana?",
     "faq.a4": "Upload brief tugasmu. Syncly bikin draf tugas lengkap dengan saran penanggung jawab, prioritas, deadline, dan dependensi. Nggak ada yang tersimpan sebelum kelompokmu cek, edit, dan konfirmasi.",
     "faq.q5": "Kapan kelompokku bisa mulai pakai Syncly?",
-    "faq.a5": "Kami lagi validasi MVP bareng mahasiswa dari November 2026 sampai Januari 2027. Gabung waitlist, kelompokmu dapat akses duluan.",
+    "faq.a5": "Prototipenya udah kami uji ke 12 mahasiswa dalam dua tahap di bulan Desember ini. Peluncuran publik direncanakan Januari 2027, di awal semester genap. Gabung waitlist, kelompokmu dapat akses duluan.",
 
     "waitlist.pill": "Akses awal",
     "waitlist.title": "Jadi kelompok pertama yang oper tongkat pakai Syncly.",
@@ -461,10 +461,10 @@ function refresh() { if (hasGsap()) window.ScrollTrigger.refresh(); }
 
 /* ---------- Hero: semi-dynamic mockups ---------- */
 function initHeroLoops() {
-  // Progress ring 0 → 60 %
+  // Progress ring 0 → 20 %
   const ring = $("#ring-fill"), num = $("#ring-num");
   const C = 2 * Math.PI * 22;
-  const target = 60;
+  const target = 20;
   if (reduceMotion || !hasGsap()) {
     ring.style.strokeDashoffset = String(C * (1 - target / 100));
     num.textContent = String(target);
