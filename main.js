@@ -2,7 +2,7 @@
    Syncly landing page
    ========================================================= */
 const CONFIG = {
-  PROTOTYPE_URL: "https://www.figma.com/proto/sV2Jm2nDC1ioTaYGhYzHKh/TK2-PPD?node-id=210-3135&starting-point-node-id=210%3A3135&page-id=39%3A2", // every "Try prototype" link, opens in a new tab
+  PROTOTYPE_URL: "https://www.figma.com/proto/sV2Jm2nDC1ioTaYGhYzHKh/TK2-PPD?node-id=278-5096&page-id=278%3A4120&starting-point-node-id=278%3A5096", // every "Try prototype" link, opens in a new tab
   WAITLIST_ENDPOINT: "https://script.google.com/macros/s/AKfycbxr6UUL_SUMJ-Q6FwXqYPS-DFtsRUio4zXxNqrr-dL7wQkvtWHo3ib55OGDLszQ62c/exec", // Google Apps Script web app URL (…/exec)
 };
 
