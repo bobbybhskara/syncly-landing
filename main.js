@@ -28,7 +28,7 @@ const I18N = {
     "hero.cta1": "Join the Waitlist",
     "hero.cta2": "Try Prototype",
     "hero.visualAlt": "Syncly app preview: task list, group progress and a blocked task becoming ready to start",
-    "stats.s1": "Student interviews", "stats.s1s": "Interviews",
+    "stats.s1": "Students tested the prototype", "stats.s1s": "Tested",
     "stats.s2": "Core MVP features", "stats.s2s": "MVP features",
     "stats.s3": "To start, for students", "stats.s3s": "To start",
 
@@ -181,7 +181,7 @@ const I18N = {
     "hero.cta1": "Gabung Waitlist",
     "hero.cta2": "Coba Prototipe",
     "hero.visualAlt": "Pratinjau aplikasi Syncly: daftar tugas, progres kelompok, dan tugas yang tadinya terblokir jadi siap dimulai",
-    "stats.s1": "Wawancara mahasiswa", "stats.s1s": "Wawancara",
+    "stats.s1": "Mahasiswa uji prototipe", "stats.s1s": "Uji prototipe",
     "stats.s2": "Fitur inti MVP", "stats.s2s": "Fitur MVP",
     "stats.s3": "Buat mulai, khusus mahasiswa", "stats.s3s": "Buat mulai",
 
